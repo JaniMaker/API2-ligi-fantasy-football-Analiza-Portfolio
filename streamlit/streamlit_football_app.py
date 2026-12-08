@@ -4,7 +4,8 @@ import pandas as pd
 
 
 if 'base_url' not in st.session_state:
-    st.session_state['base_url'] = '[add Base URL]'
+    #[add Base URL] API url
+    st.session_state['base_url'] = 'https://legendary-space-goggles-wrgv5x4v7pjx35g64-8000.app.github.dev'
 
 logging.basicConfig(
     filename='football_app.log',  
