@@ -4,7 +4,7 @@ from airflow.decorators import dag
 from airflow.providers.http.operators.http import HttpOperator
 from airflow.operators.python import PythonOperator
 from airflow.models import Variable
-from shared_functions import upsert_player_data
+from chapter10.shared_functions import upsert_player_data
 
 
 def health_check_response(response):
