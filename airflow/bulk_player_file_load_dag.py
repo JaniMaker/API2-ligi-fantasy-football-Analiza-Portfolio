@@ -15,7 +15,7 @@ def retrieve_bulk_player_file(**context):
     http_conn_id = 'repository_raw_url'
     http_connection = BaseHook.get_connection(http_conn_id)
 
-    file_endpoint = "chapter10/player_data_partial.parquet"
+    file_endpoint = "airflow/player_data_partial.parquet"
 
     file_url = f"{http_connection.host}{file_endpoint}"
 
