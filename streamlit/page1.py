@@ -1,5 +1,5 @@
 import streamlit as st
-import streamlit.swc_simple_client as swc
+import swc_simple_client as swc
 import pandas as pd
 import logging
 
